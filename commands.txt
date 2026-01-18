@@ -1,0 +1,14 @@
+git config --global user.name "Mable"
+git config --global user.email "..."
+git config --list
+
+git init
+git status
+git add .
+git commit -m " my first try"
+git log
+git branch -m main
+git remote add origin https...
+git push -u origin main
+
+git clone https...
